@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crabwise</title>
+<meta name="description" content="An offline E6B flight computer for student and private pilots. Large type, bought once, no subscription.">
+<link rel="icon" href="../crab-512.png">
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && "ontouchend" in document);
+  var android = /Android/.test(ua);
+  if (ios) location.replace("https://apps.apple.com/app/id6813311167");
+  else if (android) location.replace("https://play.google.com/store/apps/details?id=com.syntheticm2m.e6b");
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:dark;--bg:#071229;--fg:#ffffff;--muted:#a9c2e8;--accent:#ffd60a;--panel:#0d1c3d;--border:#1c3466;}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:'Inter',sans-serif;display:grid;place-items:center;min-height:100vh;text-align:center;}
+  main{padding:32px 24px;max-width:420px;}
+  img{width:96px;height:96px;margin-bottom:14px;}
+  h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:36px;margin:0 0 8px;}
+  h1 .wise{color:var(--accent);}
+  p{color:var(--muted);margin:0 0 26px;}
+  a{display:block;margin:12px 0;padding:14px 18px;border-radius:12px;background:var(--accent);color:#071229;
+    text-decoration:none;font-family:'Archivo',sans-serif;font-weight:800;font-size:16px;}
+  a.alt{background:transparent;color:var(--accent);border:1px solid var(--border);}
+</style>
+</head>
+<body>
+<main>
+  <img src="../crab-512.png" alt="Crabwise mascot">
+  <h1>Crab<span class="wise">wise</span></h1>
+  <p>An offline E6B flight computer. Large type, bought once.</p>
+  <a href="https://apps.apple.com/app/id6813311167">Download on the App Store</a>
+  <a class="alt" href="https://play.google.com/store/apps/details?id=com.syntheticm2m.e6b">Get it on Google Play</a>
+</main>
+</body>
+</html>

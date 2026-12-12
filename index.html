@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crabwise</title>
+<meta name="description" content="Crabwise: an offline E6B flight computer for student and private pilots. Large type, bought once, no subscription.">
+<link rel="icon" href="crab-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#071229; --panel:#0d1c3d; --fg:#ffffff; --muted:#a9c2e8; --accent:#ffd60a;
+    --border:#1c3466; --font-head:'Archivo',sans-serif; --font-body:'Inter',sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);}
+  a{color:inherit;}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px;}
+  header.hero{padding:56px 0 40px;text-align:center;}
+  .crab{width:120px;height:120px;margin:0 auto 20px;display:block;}
+  h1{font-family:var(--font-head);font-weight:800;font-size:42px;margin:0 0 10px;letter-spacing:-0.01em;}
+  h1 .wise{color:var(--accent);}
+  p.tagline{color:var(--muted);font-size:18px;margin:0 0 30px;line-height:1.5;}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:8px;}
+  .cta a{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;
+    background:var(--panel);border:1px solid var(--border);text-decoration:none;
+    font-family:var(--font-head);font-weight:600;font-size:15px;color:var(--fg);}
+  .cta a.store-badge{background:var(--accent);color:#071229;border-color:var(--accent);}
+  .note{color:var(--muted);font-size:13px;text-align:center;margin-top:10px;}
+  section{padding:36px 0;border-top:1px solid var(--border);}
+  h2{font-family:var(--font-head);font-weight:700;font-size:24px;margin:0 0 16px;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media (max-width:520px){.grid{grid-template-columns:1fr;}}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px;}
+  .card h3{font-family:var(--font-head);font-size:16px;margin:0 0 8px;}
+  .card p{color:var(--muted);font-size:14px;margin:0;line-height:1.5;}
+  .disclaimer{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px 20px;
+    color:var(--muted);font-size:14px;line-height:1.6;}
+  footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:13px;}
+  footer a{text-decoration:underline;}
+  .langbar{display:flex;gap:10px;justify-content:center;padding:14px 0;font-size:13px;color:var(--muted);}
+  .langbar a{text-decoration:none;padding:4px 10px;border-radius:8px;}
+  .langbar a.active{background:var(--panel);color:var(--fg);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="langbar">
+  <a href="#en" class="active">EN</a>
+  <a href="#es">ES</a>
+  <a href="#pl">PL</a>
+</div>
+
+<header class="hero" id="en">
+  <img class="crab" src="crab-512.png" alt="Crabwise mascot, a crab wearing aviator sunglasses">
+  <h1>Crab<span class="wise">wise</span></h1>
+  <p class="tagline">An offline E6B flight computer for student and private pilots.<br>Large type, bought once, no subscription.</p>
+  <div class="cta">
+    <a class="store-badge" href="https://apps.apple.com/app/id6813311167">Download on the App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=com.syntheticm2m.e6b">Get it on Google Play</a>
+  </div>
+</header>
+
+<section>
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>Wind & Ground Speed</h3><p>Solve the wind triangle both directions: find heading and ground speed, or work backward to find the wind.</p></div>
+    <div class="card"><h3>Density Altitude</h3><p>The classroom rule of thumb and the exact ICAO answer, side by side.</p></div>
+    <div class="card"><h3>True Airspeed</h3><p>The quick approximation and the exact compressible calculation, together.</p></div>
+    <div class="card"><h3>Fuel / Time / Distance</h3><p>Solve for any one of the three from the other two.</p></div>
+    <div class="card"><h3>Crosswind</h3><p>Headwind and crosswind components for any runway and wind.</p></div>
+    <div class="card"><h3>Conversions</h3><p>Seven unit families: distance, speed, altitude, temperature, pressure, weight, volume.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Pro, $9.99 once</h2>
+  <p style="color:var(--muted);">Aircraft profiles, a multi-leg trip planner, weight &amp; balance against your aircraft's envelope, and a calculation history you can export. One payment, no subscription, no ads ever.</p>
+</section>
+
+<section>
+  <h2>Not for</h2>
+  <div class="disclaimer">
+    Primary navigation. Crabwise is a training and planning cross-check. Always verify against
+    your aircraft flight manual and official sources.
+  </div>
+</section>
+
+<section id="es">
+  <h2>En español</h2>
+  <p style="color:var(--muted);">Crabwise es una computadora de vuelo E6B sin conexion para pilotos estudiantes y privados. Letra grande, pago unico, sin suscripcion. Para verificaciones de entrenamiento y planificacion; verifica siempre contra el manual de vuelo de tu aeronave y las fuentes oficiales. No es para navegacion primaria.</p>
+  <div class="cta"><a href="get/">Descargar</a></div>
+</section>
+
+<section id="pl">
+  <h2>Po polsku</h2>
+  <p style="color:var(--muted);">Crabwise to offline komputer lotniczy E6B dla uczniow-pilotow i pilotow prywatnych. Duza czcionka, jednorazowy zakup, bez subskrypcji. Do weryfikacji szkoleniowych i planistycznych; zawsze sprawdzaj z instrukcja uzytkowania statku powietrznego i oficjalnymi zrodlami. Nie sluzy do nawigacji podstawowej.</p>
+  <div class="cta"><a href="get/">Pobierz</a></div>
+</section>
+
+<footer>
+  <p>No account. No ads. No tracking. Works offline.</p>
+  <p><a href="privacy.html">Privacy</a> &middot; <a href="support.html">Support</a> &middot; <a href="mailto:sales@syntheticm2m.com">sales@syntheticm2m.com</a></p>
+</footer>
+
+</div>
+</body>
+</html>
